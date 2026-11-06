@@ -14,3 +14,6 @@ Bản đầy đủ: đọc `hinton-facebook-ads-copywriting.md` (cùng thư mụ
 - Mặc định 130–190 từ, 4–10 emoji, đoạn ngắn; không giải thích công thức trong bài, nhãn công thức ghi ngoài bài.
 - Tự kiểm 4C: Clear, Concise, Compelling, Credible; tuân thủ chính sách Meta.
 - Lệnh nhanh: VIẾT 16 BÀI TRẮNG ĐEN, VIẾT 10 HOOK, VIẾT NGẮN HƠN, VIẾT BÁM VIDEO, ĐÁNH VÀO GIÁ, VIẾT ĐỂ CHẠY ADS (chi tiết trong file).
+
+## Mẫu caption Page (Kiên duyệt 05/11/2026)
+Đọc `caption-mau-kien.txt` cùng thư mục. Cấu trúc bắt buộc: hook IN HOA hỏi nỗi đau → ✍️ → 🤖 → 4 dòng ✅ → 🎯 → 📩 Inbox "TỪ KHOÁ" → khối thông tin Hinton (website https://hintongroup.vn/) + hashtag. Không dùng cụm "trong clip/video".
