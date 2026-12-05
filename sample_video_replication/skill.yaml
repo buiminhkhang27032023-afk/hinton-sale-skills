@@ -1,0 +1,5 @@
+name: sample_video_replication
+title: Sample Video Replication
+description: Replicate a supplied sample video as a full-length video by measuring the sample, rebuilding it in fixed-length segments from pose frames and a per-second script, and assembling the segments with the sample's full original audio.
+category: Media
+include_in_prompt: false

@@ -1,0 +1,5 @@
+name: "douyin-tiktok-download-api"
+title: "Tải video TikTok / Douyin không watermark"
+description: "Tải video TikTok, Douyin và Bilibili không watermark, lấy metadata, comment và danh sách video của một tài khoản bằng Douyin_TikTok_Download_API (Evil0ctal) hoặc yt-dlp khi chưa có server DTK."
+category: "Work and knowledge"
+include_in_prompt: true

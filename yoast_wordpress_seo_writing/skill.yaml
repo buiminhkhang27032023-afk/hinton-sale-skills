@@ -1,0 +1,22 @@
+name: yoast_wordpress_seo_writing
+title: Yoast SEO WordPress Writing
+description: Write and revise WordPress posts that reach Yoast green without keyword stuffing for a series the user wants published directly.
+category: Writing
+include_in_prompt: false
+skill_improvement:
+  managed: true
+  status: active
+  evidence_handles:
+  - 'chunk_handoff: batch 1 Yoast fix msg-c71d12cd'
+  - 'chunk_handoff: batch 2 all green msg-1ae73773'
+  - message:assistant-msg-fce62a00-ac93-46ea-4387-3c3439439df6
+  - 'load_evidence: skill_inventory yoast search found no Yoast SEO skill'
+  measurement:
+    proxy_metric_id: objective_success_rate
+    success_criterion: At least 90 percent of the next 20 WordPress posts published after install are Yoast green for SEO and readability on first publish or after one revision, with no invented price, shelf life or ingredient in those posts.
+    window_days: 14
+  needs_review: false
+  rationale: Batch 1 reached Yoast green only for the mango post at first, while kiwi density was 25 against a max of 9, strawberry 21 against 7, blueberry 23 against 9 and aloe 25 against 10, with more than 75 percent of subheadings containing the keyword and no outbound link. The fix that reduced the full keyword to about 3 body occurrences and to 1 of 11 headings, plus a Fanpage outbound link verified from a published post footer, made all 5 batch 1 posts green, and batches 2 and 3 then published all green. No existing skill in the inventory covers this Yoast method, so later batches and other sessions would otherwise re-derive the same density error. The Page reply failures were not turned into a second proposal because they are already covered by the existing unmanaged custom skill v_n_phong_tr_l_i_kh_ch_page, which this loop cannot update, and a duplicate managed copy would conflict with it.
+  review_after: 2026-11-17T07:48:26.223860+00:00
+  reviewed_at: 2026-11-03T07:48:26.223860+00:00
+  run_id: sirun_c633271705134c999c9e687f4079e2a0

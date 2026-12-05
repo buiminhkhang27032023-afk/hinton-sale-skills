@@ -1,0 +1,22 @@
+name: page_check_browser_briefing
+title: Brief a Facebook Page check browser worker
+description: Brief a delegated browser worker for a Facebook Page inbox, comment or care check so it carries the verified facts and the single-profile sequence that keep getting dropped.
+category: Work and knowledge
+include_in_prompt: true
+skill_improvement:
+  managed: true
+  status: active
+  evidence_handles:
+  - 'chunk_handoff: rule 23 tenth violation 2026-11-29T07:20:17Z Kim Dong'
+  - 'chunk_handoff: worker-named cause 2026-11-28T15:40:00Z brief omitted rule 23 and Grok'
+  - 'load_evidence: skill_inventory v_n_phong_tr_l_i_kh_ch_page revision 2fae629710c9a7d6cfc01391fb1807ea37182910816694a272d4d47e69cc4816'
+  - 'load_evidence: skill_inventory yoast_wordpress_seo_writing learning rationale on unmanaged Page reply skill'
+  measurement:
+    proxy_metric_id: objective_success_rate
+    success_criterion: In the 14 days after install, check summaries record at most 1 live reply opening with the AI fee as a retail price and zero greetings sent before thread history loads, across Page inbox and comment checks, against 10 rule 23 violations in the 2026-11-28 to 2026-11-29 window.
+    window_days: 14
+  needs_review: false
+  rationale: Rule 23 reached its 10th live violation in the window, with the worker naming the cause as the browser task brief omitting rule 23 and Grok, while correctly briefed replies in the same window used the right template. The rule text itself is already correct in the unmanaged Page reply skill at revision 2fae629710c9a7d6cfc01391fb1807ea37182910816694a272d4d47e69cc4816, which this loop cannot update, and a prior run already declined a duplicate managed copy of it. The same brief gap also produced default-to-course-02 replies, quote deferrals to Zalo, a duplicate greeting before history loaded, and parallel check and backstop collisions on the shared Default profile. This new skill is not a copy of the reply rules. It teaches the delegator to paste a short verified facts block into every brief and to sequence one run per profile, which is the mechanism the evidence names. The stalled Sale follow-up and Zalo logout are credential and user-decision blocks and are not proposed as skill fixes.
+  review_after: 2026-12-13T07:48:26.471072+00:00
+  reviewed_at: 2026-11-29T07:48:26.471072+00:00
+  run_id: sirun_cbad49305b10469ea21b350e7a010086
